@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime
+.env
+*.env.local
+
+# Backend artifacts
+retentionos/backend/uploads/
+retentionos/backend/projects/
+retentionos/backend/outputs/
+
+# Logs
+*.log
+/tmp/
+
+# Git
+*.orig

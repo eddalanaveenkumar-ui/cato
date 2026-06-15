@@ -1,0 +1,191 @@
+{
+  "assets": [
+    {
+      "asset_id": "broll_technology",
+      "name": "Robots & Computers",
+      "type": "b_roll",
+      "keywords": [
+        "ai",
+        "robot",
+        "technology",
+        "coding",
+        "computers",
+        "future"
+      ],
+      "emotion": "excited",
+      "intensity": 6.5,
+      "duration": 5.0,
+      "usage_rules": "Use when explaining tech/AI concepts.",
+      "thumbnail": null,
+      "filepath": "assets/b_roll/tech_broll.mp4"
+    },
+    {
+      "asset_id": "broll_money",
+      "name": "Cash counting & Growth",
+      "type": "b_roll",
+      "keywords": [
+        "money",
+        "cash",
+        "business",
+        "growth",
+        "wealth",
+        "revenue"
+      ],
+      "emotion": "excited",
+      "intensity": 8.0,
+      "duration": 4.5,
+      "usage_rules": "Use when talking about revenue, pricing, or wealth.",
+      "thumbnail": null,
+      "filepath": "assets/b_roll/money_broll.mp4"
+    },
+    {
+      "asset_id": "broll_office",
+      "name": "Team workspace",
+      "type": "b_roll",
+      "keywords": [
+        "office",
+        "work",
+        "meeting",
+        "collaboration",
+        "startup",
+        "company"
+      ],
+      "emotion": "neutral",
+      "intensity": 4.0,
+      "duration": 6.0,
+      "usage_rules": "Use when explaining team operations or meetings.",
+      "thumbnail": null,
+      "filepath": "assets/b_roll/office_broll.mp4"
+    },
+    {
+      "asset_id": "meme_confusion",
+      "name": "Confused math lady",
+      "type": "memes",
+      "keywords": [
+        "failure",
+        "confusion",
+        "question",
+        "math",
+        "shock",
+        "lost"
+      ],
+      "emotion": "confused",
+      "intensity": 7.0,
+      "duration": 3.0,
+      "usage_rules": "Use during coding bugs or confusing questions.",
+      "thumbnail": null,
+      "filepath": "assets/memes/confused_math.mp4"
+    },
+    {
+      "asset_id": "meme_success",
+      "name": "Victory cheer",
+      "type": "memes",
+      "keywords": [
+        "success",
+        "victory",
+        "humor",
+        "win",
+        "celebration",
+        "wow"
+      ],
+      "emotion": "excited",
+      "intensity": 9.0,
+      "duration": 2.5,
+      "usage_rules": "Use when results/payoffs are achieved.",
+      "thumbnail": null,
+      "filepath": "assets/memes/victory_meme.mp4"
+    },
+    {
+      "asset_id": "meme_failure",
+      "name": "Epic fail facepalm",
+      "type": "memes",
+      "keywords": [
+        "fail",
+        "mistake",
+        "disaster",
+        "sarcasm",
+        "unexpected",
+        "oops"
+      ],
+      "emotion": "sad",
+      "intensity": 8.5,
+      "duration": 4.0,
+      "usage_rules": "Use when problems, mistakes, or errors occur.",
+      "thumbnail": null,
+      "filepath": "assets/memes/facepalm_meme.mp4"
+    },
+    {
+      "asset_id": "sfx_impact",
+      "name": "Cinematic Hit Impact",
+      "type": "sound_effects",
+      "keywords": [
+        "impact",
+        "hit",
+        "slam",
+        "boom",
+        "emphasis",
+        "reveal"
+      ],
+      "emotion": "excited",
+      "intensity": 9.5,
+      "duration": 2.0,
+      "usage_rules": "Use for pattern interrupts, titles, or reveals.",
+      "thumbnail": null,
+      "filepath": "assets/sound_effects/impact.wav"
+    },
+    {
+      "asset_id": "sfx_whoosh",
+      "name": "Transition Whoosh",
+      "type": "sound_effects",
+      "keywords": [
+        "whoosh",
+        "swoosh",
+        "transition",
+        "fast",
+        "movement"
+      ],
+      "emotion": "neutral",
+      "intensity": 5.0,
+      "duration": 1.0,
+      "usage_rules": "Use alongside slide/zoom cuts and transitions.",
+      "thumbnail": null,
+      "filepath": "assets/sound_effects/whoosh.wav"
+    },
+    {
+      "asset_id": "sfx_pop",
+      "name": "Bubble Pop Click",
+      "type": "sound_effects",
+      "keywords": [
+        "pop",
+        "click",
+        "bubble",
+        "appear",
+        "caption"
+      ],
+      "emotion": "happy",
+      "intensity": 3.0,
+      "duration": 0.5,
+      "usage_rules": "Use when key icons or highlighted text pop on screen.",
+      "thumbnail": null,
+      "filepath": "assets/sound_effects/pop.wav"
+    },
+    {
+      "asset_id": "sfx_riser",
+      "name": "Tension Riser",
+      "type": "sound_effects",
+      "keywords": [
+        "riser",
+        "tension",
+        "build",
+        "suspense",
+        "danger"
+      ],
+      "emotion": "fear",
+      "intensity": 8.0,
+      "duration": 5.0,
+      "usage_rules": "Use in hooks to build suspense before outcomes.",
+      "thumbnail": null,
+      "filepath": "assets/sound_effects/riser.wav"
+    }
+  ]
+}

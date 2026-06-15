@@ -1,0 +1,34 @@
+[
+    {
+        "image": "sample-1.jpg",
+        "analysis": {
+            "scene": "office",
+            "objects": [
+                {
+                    "type": "table",
+                    "position": "left"
+                },
+                {
+                    "type": "desk",
+                    "position": "right"
+                },
+                {
+                    "type": "phone",
+                    "position": "left"
+                },
+                {
+                    "type": "tablet",
+                    "position": "left"
+                },
+                {
+                    "type": "flowers",
+                    "position": "right"
+                }
+            ],
+            "people": 1,
+            "activity": "working",
+            "camera_angle": "front",
+            "text_on_screen": ""
+        }
+    }
+]
